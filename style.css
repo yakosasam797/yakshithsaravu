@@ -3902,6 +3902,16 @@ button { border:none; background:none; cursor:pointer; font-family:inherit; }
   object-fit: cover;
   transition: transform 1s var(--ease-out-expo);
 }
+.work__project-thumb--vimaksh {
+  background: #f1eee7;
+}
+.work__project-thumb--paryatech {
+  background: #0b574f;
+}
+.work__project-thumb--vimaksh img,
+.work__project-thumb--paryatech img {
+  object-fit: contain;
+}
 .work__project:hover .work__project-thumb img {
   transform: scale(1.04);
 }
