@@ -1495,9 +1495,7 @@ button { border:none; background:none; cursor:pointer; font-family:inherit; }
   align-items: center;
   justify-content: center;
   width: 100%;
-  min-height: calc(100vh - 80px);
-  min-height: calc(100svh - 80px);
-  padding: 20px clamp(16px, 3vw, 48px);
+  padding: 0 clamp(16px, 3vw, 48px);
   overflow: hidden;
 }
 .cs-cover__image img {
@@ -2417,7 +2415,6 @@ button { border:none; background:none; cursor:pointer; font-family:inherit; }
   max-width: 700px;
 }
 .cs-screen__image {
-  padding: clamp(12px, 2vw, 24px);
   border-radius: 16px;
   overflow: hidden;
   border: 1px solid var(--border-color);

@@ -95,10 +95,8 @@
   align-items: center;
   justify-content: center;
   width: 100%;
-  min-height: calc(100vh - 76px);
-  min-height: calc(100svh - 76px);
   margin: 0;
-  padding: 24px clamp(16px, 3vw, 48px);
+  padding: 0 clamp(16px, 3vw, 48px);
   background: #e9e9df;
 }
 .vm-frame img {
@@ -129,7 +127,7 @@
 .vm-back-link:hover { color: #fff; }
 
 @media (max-width: 700px) {
-  .vm-frame { min-height: calc(100svh - 62px); padding: 16px; }
+  .vm-frame { padding: 0 16px; }
   .vm-frame img { max-height: calc(100svh - 116px); }
   .vm-nav__links { gap: 14px; }
   .vm-nav__links a { font-size: 11px; }

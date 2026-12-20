@@ -560,7 +560,7 @@
 
 /* Mobile Screen Image Layouts */
 .wk-screens {
-  padding: clamp(12px, 1.5vh, 24px) clamp(20px, 4vw, 60px);
+  padding: 0 clamp(20px, 4vw, 60px);
   margin-top: 16px;
   margin-bottom: 24px;
   max-width: 1200px;
