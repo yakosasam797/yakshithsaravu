@@ -83,6 +83,9 @@
   display: block;
   width: 100%;
   height: auto;
+  max-height: calc(100vh - 280px);
+  max-height: calc(100svh - 280px);
+  object-fit: contain;
 }
 
 .wk-hero__phone--center {
@@ -557,7 +560,7 @@
 
 /* Mobile Screen Image Layouts */
 .wk-screens {
-  padding: 0 clamp(20px, 4vw, 60px);
+  padding: clamp(12px, 1.5vh, 24px) clamp(20px, 4vw, 60px);
   margin-top: 16px;
   margin-bottom: 24px;
   max-width: 1200px;
@@ -604,6 +607,9 @@
 .wk-screen img {
   width: 100%;
   height: auto;
+  max-height: calc(100vh - 220px);
+  max-height: calc(100svh - 220px);
+  object-fit: contain;
   display: block;
   border-radius: 20px;
   box-shadow:

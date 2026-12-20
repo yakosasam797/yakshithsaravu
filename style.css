@@ -1490,14 +1490,24 @@ button { border:none; background:none; cursor:pointer; font-family:inherit; }
   background: var(--bg-primary);
 }
 .cs-cover__image {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 100%;
+  min-height: calc(100vh - 80px);
+  min-height: calc(100svh - 80px);
+  padding: 20px clamp(16px, 3vw, 48px);
   overflow: hidden;
 }
 .cs-cover__image img {
-  width: 100%;
+  width: auto;
   height: auto;
+  max-width: 100%;
+  max-height: calc(100vh - 120px);
+  max-height: calc(100svh - 120px);
   display: block;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 /* ══════════════════════════════════════
@@ -2407,6 +2417,7 @@ button { border:none; background:none; cursor:pointer; font-family:inherit; }
   max-width: 700px;
 }
 .cs-screen__image {
+  padding: clamp(12px, 2vw, 24px);
   border-radius: 16px;
   overflow: hidden;
   border: 1px solid var(--border-color);
@@ -2414,6 +2425,9 @@ button { border:none; background:none; cursor:pointer; font-family:inherit; }
 .cs-screen__image img {
   width: 100%;
   height: auto;
+  max-height: calc(100vh - 220px);
+  max-height: calc(100svh - 220px);
+  object-fit: contain;
   display: block;
 }
 
@@ -3869,8 +3883,12 @@ button { border:none; background:none; cursor:pointer; font-family:inherit; }
 .work__project-thumb--paryatech {
   background: #0b574f;
 }
+.work__project-thumb--paryatech-design-system {
+  background: #0b534b;
+}
 .work__project-thumb--vimaksh img,
-.work__project-thumb--paryatech img {
+.work__project-thumb--paryatech img,
+.work__project-thumb--paryatech-design-system img {
   object-fit: contain;
 }
 .work__project:hover .work__project-thumb img {

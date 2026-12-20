@@ -478,7 +478,7 @@
 
 /* Image layouts */
 .spcs-showcase__images {
-  padding: 0 clamp(20px, 4vw, 60px);
+  padding: clamp(16px, 2vh, 28px) clamp(20px, 4vw, 60px);
   margin-top: 16px;
   margin-bottom: 24px;
 }
@@ -522,6 +522,9 @@
 .spcs-showcase__img-wrap img {
   width: 100%;
   height: auto;
+  max-height: calc(100vh - 220px);
+  max-height: calc(100svh - 220px);
+  object-fit: contain;
   display: block;
   border-radius: 12px;
   border: 1px solid var(--border-color);
