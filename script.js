@@ -61,15 +61,39 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ── Navigation Scroll Effect ──
   const nav = document.getElementById('nav');
-  let lastScrollY = 0;
+  let lastScrollY = window.scrollY;
+  let scrollDirection = 0;
+  let directionDistance = 0;
 
   window.addEventListener('scroll', () => {
     const currentScrollY = window.scrollY;
 
-    if (currentScrollY > 80) {
-      nav.classList.add('scrolled');
-    } else {
-      nav.classList.remove('scrolled');
+    if (nav) {
+      if (currentScrollY > 80) {
+        nav.classList.add('scrolled');
+      } else {
+        nav.classList.remove('scrolled');
+      }
+
+      if (nav.classList.contains('cs-nav')) {
+        const delta = currentScrollY - lastScrollY;
+        if (currentScrollY < 80) {
+          nav.classList.remove('nav-hidden');
+          scrollDirection = 0;
+          directionDistance = 0;
+        } else if (delta !== 0) {
+          const nextDirection = Math.sign(delta);
+          if (nextDirection !== scrollDirection) {
+            scrollDirection = nextDirection;
+            directionDistance = 0;
+          }
+          directionDistance += Math.abs(delta);
+
+          if (directionDistance >= 10) {
+            nav.classList.toggle('nav-hidden', nextDirection > 0);
+          }
+        }
+      }
     }
 
     lastScrollY = currentScrollY;

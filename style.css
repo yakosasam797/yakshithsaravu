@@ -1440,6 +1440,10 @@ button { border:none; background:none; cursor:pointer; font-family:inherit; }
   border-bottom: 1px solid var(--border-color);
   transition: all var(--transition-fast);
 }
+.cs-nav.nav-hidden {
+  transform: translateY(calc(-100% - 1px));
+  pointer-events: none;
+}
 .cs-nav__inner {
   display: flex;
   align-items: center;
