@@ -64,7 +64,7 @@
 }
 .pds-frame img {
   display: block;
-  width: auto;
+  width: min(74vw, 1600px);
   height: auto;
   max-width: 100%;
   max-height: calc(100vh - 140px);
@@ -80,6 +80,7 @@
 
 @media (max-width: 700px) {
   .pds-frame { padding: 0 16px; }
+  .pds-frame img { width: 100%; }
   .pds-frame img { max-height: calc(100svh - 116px); }
   .pds-hero { min-height: 0; padding: 135px 0 30px; }
   .pds-eyebrow { max-width: 320px; font-size: 9px; }

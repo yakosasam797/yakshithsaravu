@@ -48,7 +48,7 @@
 }
 .pt-frame img {
   display: block;
-  width: auto;
+  width: min(74vw, 1600px);
   height: auto;
   max-width: 100%;
   max-height: calc(100vh - 140px);
@@ -70,6 +70,7 @@
 
 @media (max-width: 760px) {
   .pt-frame { padding: 0 16px; }
+  .pt-frame img { width: 100%; }
   .pt-frame img { max-height: calc(100svh - 116px); }
   .pt-nav__links { gap: 14px; }
   .pt-nav__links a { font-size: 11px; }

@@ -1332,6 +1332,9 @@ button { border:none; background:none; cursor:pointer; font-family:inherit; }
    RESPONSIVE — MOBILE
    ══════════════════════════════════════ */
 @media (max-width: 768px) {
+  .cs-cover__image img,
+  .cs-screen__image { width: 100%; }
+
   .nav__ctas { display:none; }
   .nav__profile-popup { display:none; }
   .nav__mobile-toggle { display:flex; }
@@ -1499,7 +1502,7 @@ button { border:none; background:none; cursor:pointer; font-family:inherit; }
   overflow: hidden;
 }
 .cs-cover__image img {
-  width: auto;
+  width: min(74vw, 1600px);
   height: auto;
   max-width: 100%;
   max-height: calc(100vh - 120px);
@@ -2415,6 +2418,10 @@ button { border:none; background:none; cursor:pointer; font-family:inherit; }
   max-width: 700px;
 }
 .cs-screen__image {
+  width: min(74vw, 1600px);
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
   border-radius: 16px;
   overflow: hidden;
   border: 1px solid var(--border-color);
