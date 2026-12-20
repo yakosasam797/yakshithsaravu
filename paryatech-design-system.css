@@ -67,9 +67,6 @@
   width: min(74vw, 1600px);
   height: auto;
   max-width: 100%;
-  max-height: calc(100vh - 140px);
-  max-height: calc(100svh - 140px);
-  object-fit: contain;
 }
 
 .pds-outro { padding: 26px 0; background: #083d37; color: #eaf2ed; }
@@ -78,10 +75,9 @@
 .pds-outro__inner a { display: inline-flex; align-items: center; gap: 10px; font: 600 14px/1.4 var(--font-display); }
 .pds-outro__inner a:hover { color: #abcfc1; }
 
-@media (max-width: 700px) {
+@media (max-width: 760px) {
   .pds-frame { padding: 0 16px; }
   .pds-frame img { width: 100%; }
-  .pds-frame img { max-height: calc(100svh - 116px); }
   .pds-hero { min-height: 0; padding: 135px 0 30px; }
   .pds-eyebrow { max-width: 320px; font-size: 9px; }
   .pds-hero h1 { font-size: clamp(54px, 15vw, 92px); }

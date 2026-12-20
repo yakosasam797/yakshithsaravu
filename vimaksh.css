@@ -104,9 +104,6 @@
   width: min(74vw, 1600px);
   height: auto;
   max-width: 100%;
-  max-height: calc(100vh - 140px);
-  max-height: calc(100svh - 140px);
-  object-fit: contain;
 }
 
 .vm-outro {
@@ -126,10 +123,9 @@
 .vm-back-link { justify-self: end; margin-top: 14px; color: #bdc5be; font-size: 12px; }
 .vm-back-link:hover { color: #fff; }
 
-@media (max-width: 700px) {
+@media (max-width: 760px) {
   .vm-frame { padding: 0 16px; }
   .vm-frame img { width: 100%; }
-  .vm-frame img { max-height: calc(100svh - 116px); }
   .vm-nav__links { gap: 14px; }
   .vm-nav__links a { font-size: 11px; }
   .vm-hero { min-height: 0; padding: 145px 0 30px; }
